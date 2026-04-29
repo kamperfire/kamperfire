@@ -1,4 +1,4 @@
-# Vladimir Romanenko
+# Vladimir
 
 AI automation engineer focused on practical Python tools, Telegram bots, browser automation, and creative AI workflows.
 
